@@ -22,7 +22,7 @@ To run this script, you need:
 
 1.  Clone the repository to your local machine:
     ```bash
-    git clone [https://github.com/YourUsername/YourRepoName.git](https://github.com/YourUsername/YourRepoName.git)
+    git clone https://github.com/MihaNormalen/Baclash_fix.git
     cd YourRepoName
     ```
 2.  Ensure the `backlash_fix.py` script is executable (optional, but good practice):
